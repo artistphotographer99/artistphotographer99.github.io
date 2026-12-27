@@ -1,5 +1,5 @@
 ---
-layout: post
+layout:post
 title:  einfach schoen, einfach facettenreich: Bescherung
 ---
 
